@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: star-abyss-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: star_abyss
+      POSTGRES_USER: star_abyss
+      POSTGRES_PASSWORD: star_abyss_local
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - star_abyss_postgres_data:/var/lib/postgresql/data
+      - ./database/migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U star_abyss -d star_abyss"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  star_abyss_postgres_data:

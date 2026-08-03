@@ -1,0 +1,57 @@
+{
+  "name": "star-abyss",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "server": "tsx server/index.ts",
+    "test": "npm run test:species && npm run test:character && npm run test:balance && npm run test:survival && npm run test:campaign && npm run test:turns && npm run test:events && npm run test:cluster && npm run test:strategy-tech && npm run test:galaxy && npm run test:authority && npm run test:account && npm run test:full-campaign",
+    "test:species": "tsx scripts/verify-species.ts",
+    "test:character": "tsx scripts/verify-character.ts",
+    "test:survival": "tsx scripts/verify-survival.ts",
+    "test:campaign": "tsx scripts/verify-campaign.ts",
+    "test:turns": "tsx scripts/verify-turns.ts",
+    "test:events": "tsx scripts/verify-events.ts",
+    "test:cluster": "tsx scripts/verify-cluster.ts",
+    "test:strategy-tech": "tsx scripts/verify-strategy-tech.ts",
+    "test:galaxy": "tsx scripts/verify-galaxy.ts",
+    "test:authority": "tsx scripts/verify-authority.ts",
+    "test:account": "tsx scripts/verify-account.ts",
+    "test:authority-api": "tsx scripts/verify-authority-api.ts",
+    "test:balance": "tsx scripts/verify-balance.ts",
+    "audit:balance": "tsx scripts/audit-balance.ts",
+    "test:full-campaign": "tsx scripts/verify-full-campaign.ts",
+    "test:ui": "playwright test",
+    "test:ui:campaign": "playwright test tests/e2e/full-campaign.spec.ts --project=desktop-chromium",
+    "test:ui:touch": "playwright test tests/e2e/mobile-touch.spec.ts",
+    "check": "tsc -b && tsc -p tsconfig.server.json --noEmit"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "fastify": "^5.2.1",
+    "lucide-react": "^0.468.0",
+    "pg": "^8.13.1",
+    "pixi.js": "^8.8.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "sharp": "^0.35.3",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^22.10.5",
+    "@types/pg": "^8.11.10",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}

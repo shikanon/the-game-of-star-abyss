@@ -1,0 +1,33 @@
+glassborne-actions.png
+size: 1254, 1254
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+glassborne-idle
+  rotate: false
+  xy: 0, 0
+  size: 627, 627
+  orig: 627, 627
+  offset: 0, 0
+  index: -1
+glassborne-move
+  rotate: false
+  xy: 627, 0
+  size: 627, 627
+  orig: 627, 627
+  offset: 0, 0
+  index: -1
+glassborne-cast
+  rotate: false
+  xy: 0, 627
+  size: 627, 627
+  orig: 627, 627
+  offset: 0, 0
+  index: -1
+glassborne-hurt
+  rotate: false
+  xy: 627, 627
+  size: 627, 627
+  orig: 627, 627
+  offset: 0, 0
+  index: -1

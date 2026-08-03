@@ -1,0 +1,30 @@
+{
+  "skeleton": {
+    "hash": "glassborne-actions-v1",
+    "spine": "4.2.00",
+    "x": 0,
+    "y": 0,
+    "width": 627,
+    "height": 627,
+    "images": "./"
+  },
+  "bones": [{ "name": "root" }],
+  "slots": [{ "name": "body", "bone": "root", "attachment": "glassborne-idle" }],
+  "skins": [{
+    "name": "default",
+    "attachments": {
+      "body": {
+        "glassborne-idle": { "type": "region", "path": "glassborne-idle", "width": 627, "height": 627 },
+        "glassborne-move": { "type": "region", "path": "glassborne-move", "width": 627, "height": 627 },
+        "glassborne-cast": { "type": "region", "path": "glassborne-cast", "width": 627, "height": 627 },
+        "glassborne-hurt": { "type": "region", "path": "glassborne-hurt", "width": 627, "height": 627 }
+      }
+    }
+  }],
+  "animations": {
+    "idle": { "slots": { "body": { "attachment": [{ "time": 0, "name": "glassborne-idle" }] } } },
+    "move": { "slots": { "body": { "attachment": [{ "time": 0, "name": "glassborne-move" }] } } },
+    "cast": { "slots": { "body": { "attachment": [{ "time": 0, "name": "glassborne-cast" }, { "time": 0.36, "name": "glassborne-idle" }] } } },
+    "hurt": { "slots": { "body": { "attachment": [{ "time": 0, "name": "glassborne-hurt" }, { "time": 0.44, "name": "glassborne-idle" }] } } }
+  }
+}
